@@ -17,7 +17,7 @@
 >         this.panner.pan.value = -1;      
 >       }
 
-- waveform-playlist: To allow deleting a single track from the playlist it was necessary to introduce a small change at `node_modules/waveform-playlist/lib/Playlist.js` in line:
+- waveform-playlist: To allow manually deleting a single track from the playlist it was necessary to introduce a small change at `node_modules/waveform-playlist/lib/Playlist.js` in line:
 
 >   key: 'clear',
 >     value: function clear(trackPos) {

@@ -1,4 +1,4 @@
-To understand the fully scope of this project you would also need to check:
+To understand the fully scope of this project you would also need to check out:
 
 - https://github.com/gilpanal/bunchofsongs_bot
 

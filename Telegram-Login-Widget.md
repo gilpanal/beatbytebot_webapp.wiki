@@ -14,7 +14,7 @@ This is the only way to test the Login Widget locally
 
 ![Set Bot Domain for the first time](https://raw.githubusercontent.com/gilpanal/bunchofsongs/master/doc/login_widget_1.jpeg)
 
-7. Type `**http://127.0.0.1:80/**` and press enter
+7. Type **http://127.0.0.1:80/** and press enter
 
 ![Type 127.0.0.1:80](https://raw.githubusercontent.com/gilpanal/bunchofsongs/master/doc/login_widget_2.jpeg)
 

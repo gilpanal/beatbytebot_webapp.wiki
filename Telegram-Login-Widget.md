@@ -22,4 +22,4 @@ This is the only way to test the Login Widget locally
 
 ![The domain was set successfully](https://raw.githubusercontent.com/gilpanal/bunchofsongs/master/doc/login_widget_3.jpeg)
 
-**NOTE**: The info generated is set in a Cookie. In the current project is also stored at localStorage and you can use it to test some API methods which require user info
+**NOTE**: The info generated is set in a Cookie. In the current project is also stored at localStorage and you can use it to test some API methods which require user info validation, in example: https://github.com/gilpanal/bunchofsongs_api#b2-get-song-info-by-id-and-user-logged

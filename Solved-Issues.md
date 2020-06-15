@@ -30,7 +30,7 @@
 
       this.tracks.forEach(function (track, pos) { 
           let shouldPlay = _this4.shouldTrackPlay(track)
-          if(trackPos){           
+          if(trackPos >= 0 ){            
             shouldPlay = pos === trackPos
           }         
           track.setOfflinePlayout(new _Playout2.default(_this4.offlineAudioContext, track.buffer));

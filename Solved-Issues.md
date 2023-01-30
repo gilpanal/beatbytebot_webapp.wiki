@@ -15,6 +15,15 @@
 - waveform-playlist: File `node_modules/waveform-playlist/lib/Playlist.js`. To export only the track just recorded
 
 ```javascript
+  
+ [...] 
+  // line 260
+  ee.on('startaudiorendering', function (type, trackPos) {
+        _this2.startOfflineRender(type, trackPos);
+  });
+
+  [...]
+  // line 524
   key: 'startOfflineRender',
     value: function startOfflineRender(type, trackPos) {      
       var _this4 = this;
@@ -89,13 +98,4 @@
       });
     }
   }
-```
-
-and also this part:
-
-```
-ee.on('startaudiorendering', function (type, trackPos) {
-        console.log(trackPos)
-        _this2.startOfflineRender(type, trackPos);
-      });
 ```

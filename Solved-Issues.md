@@ -90,3 +90,12 @@
     }
   }
 ```
+
+and also this part:
+
+```
+ee.on('startaudiorendering', function (type, trackPos) {
+        console.log(trackPos)
+        _this2.startOfflineRender(type, trackPos);
+      });
+```
